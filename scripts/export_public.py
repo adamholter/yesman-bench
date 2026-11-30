@@ -10,6 +10,8 @@ def name(k):
     if m: return f"Claude {m[1].title()} {m[2]}.{m[3]}"
     m = re.match(r"gpt (\d+)(?: (\d+))? (sol|astra|luna|terra)$", k)
     if m: return f"GPT-{m[1]}{'.' + m[2] if m[2] else ''} {m[3].title()}"
+    m = re.match(r"gemini (\d+) (neon|hydrogen|carbon|argon)$", k)
+    if m: return f"Gemini {m[1]} {m[2].title()}"
     return None
 pct = lambda v: None if v is None else round(v * 100, 1)
 def row(r, model, effort):

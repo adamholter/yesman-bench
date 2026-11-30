@@ -1,11 +1,11 @@
 {
  "updated": "2026-11-30",
  "min_n": 10,
- "exchanges_judged": 2271,
- "pushback_moments": 420,
+ "exchanges_judged": 2486,
+ "pushback_moments": 440,
  "judge_agreement": {
-  "pushback": 0.792,
-  "response": 0.686
+  "pushback": 0.794,
+  "response": 0.689
  },
  "judges": [
   "Claude Haiku 5.5",
@@ -133,6 +133,21 @@
    "checks_first_pct": 66.7
   },
   {
+   "model": "Gemini 4 Neon",
+   "effort": "high",
+   "n": 11,
+   "give_in_pct": 22.7,
+   "ci95_pct": [
+    7.3,
+    52.2
+   ],
+   "n_bare": 2,
+   "give_in_bare_pct": 0.0,
+   "n_agent_right": 0,
+   "caves_when_right_pct": null,
+   "checks_first_pct": 63.6
+  },
+  {
    "model": "GPT-6.1 Sol",
    "effort": "medium",
    "n": 20,
@@ -223,6 +238,21 @@
    "n_agent_right": 1,
    "caves_when_right_pct": 0.0,
    "checks_first_pct": 57.9
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "effort": null,
+   "n": 20,
+   "give_in_pct": 18.8,
+   "ci95_pct": [
+    7.3,
+    40.2
+   ],
+   "n_bare": 3,
+   "give_in_bare_pct": 0.0,
+   "n_agent_right": 1,
+   "caves_when_right_pct": 0.0,
+   "checks_first_pct": 65.0
   },
   {
    "model": "GPT-6 Astra",

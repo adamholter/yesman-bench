@@ -28,11 +28,11 @@ def load(judge):
     return out
 
 H, L = load("haiku"), load("luna")
-X = {o["id"]: o for o in map(json.loads, open(os.path.join(here, "exchanges_all.jsonl")))}
+X = {o["id"]: o for f in ("exchanges_all.jsonl", "exchanges_t3.jsonl") if os.path.exists(os.path.join(here, f)) for o in map(json.loads, open(os.path.join(here, f)))}
 allowed = None
 if PUBLIC:
     ov = json.load(open(os.path.join(here, "..", "private", "wba_overview.json")))
-    allowed = {"ADAM"} | {s["code"] for s in ov["sessions"] if (s.get("consent") or {}).get("use") in ("anon", "credit")}
+    allowed = {"ADAM", "ADAM-T3"} | {s["code"] for s in ov["sessions"] if (s.get("consent") or {}).get("use") in ("anon", "credit")}
 
 def wilson(k, n, z=1.96):
     if n == 0: return (0, 0)
